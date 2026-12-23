@@ -2,9 +2,9 @@
 
 ## 1. Storage module
 
-- [ ] 1.1 Create `src/taskStorage.js` with the key `todo-dashboard.tasks`, and a `saveTasks(tasks)` that writes JSON inside `try/catch` and ignores failures. Verify by checking that `npm run lint` passes.
-- [ ] 1.2 Add `loadTasks()`, which reads and parses inside `try/catch`, returns `[]` for missing, invalid, or non-array data, drops entries without a string `id` and `title`, and defaults `description` and `status` to `''`. Verify by checking that `npm run lint` passes.
-- [ ] 1.3 If `add-task-priority` is applied, normalise a missing or unknown `priority` to `DEFAULT_PRIORITY` in `loadTasks`. Verify that a saved task without `priority` loads with a Low badge and that editing it shows Low selected.
+- [x] 1.1 Create `src/taskStorage.js` with the key `todo-dashboard.tasks`, and a `saveTasks(tasks)` that writes JSON inside `try/catch` and ignores failures. Verify by checking that `npm run lint` passes.
+- [x] 1.2 Add `loadTasks()`, which reads and parses inside `try/catch`, returns `[]` for missing, invalid, or non-array data, drops entries without a string `id` and `title`, and defaults `description` and `status` to `''`. Verify by checking that `npm run lint` passes.
+- [x] 1.3 If `add-task-priority` is applied, normalise a missing or unknown `priority` to `DEFAULT_PRIORITY` in `loadTasks`. Verify that a saved task without `priority` loads with a Low badge and that editing it shows Low selected.
 
 ## 2. Wire into the app
 

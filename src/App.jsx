@@ -1,10 +1,15 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import TaskForm from './components/TaskForm'
 import TaskList from './components/TaskList'
+import { loadTasks, saveTasks } from './taskStorage'
 
 function App() {
-  const [tasks, setTasks] = useState([])
+  const [tasks, setTasks] = useState(loadTasks)
   const [editingTaskId, setEditingTaskId] = useState(null)
+
+  useEffect(() => {
+    saveTasks(tasks)
+  }, [tasks])
 
   const editingTask = tasks.find((task) => task.id === editingTaskId) ?? null
 
