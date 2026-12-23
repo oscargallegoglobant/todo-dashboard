@@ -12,8 +12,8 @@
 
 ## 3. Verification
 
-- [ ] 3.1 Run `npm run lint` and `npm run build` and verify both succeed.
-- [ ] 3.2 In `npm run dev`, walk through every scenario in `specs/task-persistence/spec.md`:
+- [x] 3.1 Run `npm run lint` and `npm run build` and verify both succeed.
+- [x] 3.2 In `npm run dev`, walk through every scenario in `specs/task-persistence/spec.md`:
   - a first visit with the key removed shows the empty list;
   - setting the key to `not json` and then to `{}` in DevTools makes the app load empty without errors;
   - reloading mid-edit returns the form to Add Task mode;
