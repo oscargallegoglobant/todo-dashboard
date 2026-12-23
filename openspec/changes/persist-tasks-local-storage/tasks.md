@@ -8,7 +8,7 @@
 
 ## 2. Wire into the app
 
-- [ ] 2.1 In `src/App.jsx`, replace `useState([])` with `useState(loadTasks)` and add `useEffect(() => saveTasks(tasks), [tasks])`. Verify in `npm run dev` that adding, editing, toggling, and deleting tasks all survive a page reload with order preserved.
+- [x] 2.1 In `src/App.jsx`, replace `useState([])` with `useState(loadTasks)` and add `useEffect(() => saveTasks(tasks), [tasks])`. Verify in `npm run dev` that adding, editing, toggling, and deleting tasks all survive a page reload with order preserved.
 
 ## 3. Verification
 
